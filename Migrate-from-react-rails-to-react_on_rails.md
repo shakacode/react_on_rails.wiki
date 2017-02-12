@@ -2,7 +2,7 @@ If you are using [react-rails](https://github.com/reactjs/react-rails) in your p
 
 1. Remove the 'react-rails' gem from your Gemfile.
 
-2. Remove the generated generated lines for react-rails in your application.js file. 
+2. Remove the generated lines for react-rails in your application.js file. 
 
 ```
 //= require react
