@@ -1,3 +1,4 @@
-Welcome to the react_on_rails wiki!
+## React on Rails Pro
 
-* Testing
+[Purchase React on Rails Pro](mailto:justin@shakacode.com)
+
