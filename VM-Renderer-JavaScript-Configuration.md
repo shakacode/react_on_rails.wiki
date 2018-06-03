@@ -1,5 +1,3 @@
-# VM Renderer JavaScript Configuration
-
 You can configure the vm-renderer with only ENV values using the provided bin file `vm-renderer`.
 
 You can also create a custom configuration file to setup and launch the vm-renderer.
