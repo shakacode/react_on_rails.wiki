@@ -1,8 +1,9 @@
 *This wiki is used ONLY for React on Rails Pro, the paid, enhanced version or React on Rails.*
-
 # React on Rails Pro
-
 Node rendering and caching performance enhancements for React on Rails.
+
+"Do you want your app to randomly crash sometimes in hard to predict ways? Then ExecJS is perfect for you"
+Anybody who regularly hits six digit request numbers a day is going to be in for a bad time." Pete Keen, https://egghead.io
 
 # Features
 
