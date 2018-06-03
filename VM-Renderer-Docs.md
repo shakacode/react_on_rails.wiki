@@ -9,7 +9,7 @@ See [[Installation]].
 
 ## Simple Command Line for vm-renderer
 
-1. ENV values for the default config are (See [[JS Configuration]] for more details):
+1. ENV values for the default config are (See [[VM Renderer JavaScript Configuration]] for more details):
     * `RENDERER_PORT`
     * `RENDERER_LOG_LEVEL`
     * `RENDERER_BUNDLE_PATH`
@@ -37,7 +37,7 @@ For the most control over the setup, create a JavaScript file to start the VmRen
    yarn init
    yarn add https://[your-github-token]:x-oauth-basic@github.com/shakacode/react_on_rails_pro.git\#master
    ```
-3. Configure a JavaScript file that will launch the rendering server per the docs in [[JS Configuration]]. For example, create a file `vm-renderer.js`. Here is a simple example that uses all the defaults except for bundlePath:
+3. Configure a JavaScript file that will launch the rendering server per the docs in [[VM Renderer JavaScript Configuration]]. For example, create a file `vm-renderer.js`. Here is a simple example that uses all the defaults except for bundlePath:
 
    ```javascript
    import path from 'path';
@@ -93,4 +93,4 @@ The VmRenderer has a protocol version on both the Rails and Node sides. If the R
 # References
 * [[Installation]].
 * [[Rails Configuration]]
-* [[JS Configuration]]
+* [[VM Renderer JavaScript Configuration]]
