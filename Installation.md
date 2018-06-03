@@ -30,4 +30,4 @@ yarn global add https://<your-github-token>:x-oauth-basic@github.com/shakacode/r
 This installs a binary `vm-renderer`.
 
 ## Configuration
-See [[Vm Renderer JavaScript Configuration]].
+See [[VM Renderer JavaScript Configuration]].
