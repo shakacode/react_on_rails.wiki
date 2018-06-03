@@ -2,6 +2,12 @@
 # React on Rails Pro
 Node rendering and caching performance enhancements for React on Rails.
 
+# Purchasing
+You have 2 options:
+
+1. React on Rails Pro comes with a [ShakaCode Pro Support Plan](https://www.shakacode.com/work/shakacode-pro-support.pdf).
+2. You can buy a license for $950/year. I can do a free trial for select companies. 
+
 # Features
 
 ## Caching
