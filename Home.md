@@ -1,9 +1,11 @@
+# React on Rails Pro
+
 Node rendering and caching performance enhancements for React on Rails.
 
 # Features
 
 ## Caching
-See [Caching](./docs/caching.md) for details.
+See [[Caching]] for details.
 
 ### Server Rendering
 Server rendering JavaScript evaluation is cached if `prerender_caching` is turned on in your Rails config. This applies to all JavaScript evaluation methods.
@@ -13,17 +15,14 @@ Server rendering JavaScript evaluation is cached if `prerender_caching` is turne
 
 ## React On Rails Pro VM Render
 The "React on Rails Pro VM Renderer" provides more efficient server rendering on a standalone Node JS server.
-See the [VM Renderer Docs](docs/vm-renderer/basics.md).
+See the [[VM Renderer Docs]].
 
 ## Other Utility Methods
-See the [Ruby API](docs/ruby-api.md).
+See the [[Ruby API]].
 
 # References
 
-* [Caching](./docs/caching.md)
-* [Rails Configuration](./docs/configuration.md)
-* [VM Renderer Docs](./docs/vm-renderer/basics.md)
-* [HTTP Caching](./docs/http-caching.md)
-
-# Contributing
-Please see [CONTRIBUTING](CONTRIBUTING.md) if you want to deploy and test this project locally.
+* [[Caching]]
+* [[Rails Configuration]]
+* [[VM Renderer Docs]]
+* [[HTTP Caching]]
