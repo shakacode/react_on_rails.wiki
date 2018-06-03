@@ -1,4 +1,4 @@
-Node rendering and caching performance enhancements for React on Rails!
+Node rendering and caching performance enhancements for React on Rails.
 
 # Features
 
