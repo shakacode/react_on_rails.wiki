@@ -1,3 +1,5 @@
+*This wiki is used ONLY for React on Rails Pro, the paid, enhanced version or React on Rails.*
+
 # React on Rails Pro
 
 Node rendering and caching performance enhancements for React on Rails.
