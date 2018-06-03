@@ -14,8 +14,8 @@ Ask [justin@shakacode.com](mailto:justin@shakacode.com) to give you one.
 
 
 ## Rails Configuration
-You don't need to create a initializer if you are satisfied with the default as described in 
-[[Ruby Configuration]]
+You don't need to create an initializer if you are satisfied with the default as described in 
+[[Rails Configuration]]
 
 # Node Package
 You only need to install the Node Package if you are using the standalone node renderer, `VmRenderer`.
