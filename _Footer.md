@@ -1,0 +1,1 @@
+For more info on demoing or buying React on Rails Pro, email [justin@shakacode.com](mailto:justin@shakacode.com).
