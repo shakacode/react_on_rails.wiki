@@ -1,7 +1,7 @@
 *This wiki is used ONLY for React on Rails Pro, the paid, enhanced version or React on Rails.*
 
 # React on Rails Pro
-Node rendering and caching performance enhancements for React on Rails. See [[Egghead React on Rails Pro Deployment Highlights]] for a case study.
+Node rendering and caching performance enhancements for React on Rails. See [[Egghead React on Rails Pro Deployment Highlights]] for a case study of React on Rails Pro usage at [egghead.io](https://egghead.io).
 
 # Purchasing
 You have 2 options:
