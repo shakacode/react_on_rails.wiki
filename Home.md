@@ -1,9 +1,11 @@
 *This wiki is used ONLY for React on Rails Pro, the paid, enhanced version or React on Rails.*
 
 # React on Rails Pro
-Node rendering and caching performance enhancements for React on Rails. See [[Egghead React on Rails Pro Deployment Highlights]] for a case study of React on Rails Pro usage at [egghead.io](https://egghead.io).
+Node rendering and caching performance enhancements for React on Rails. 
 
-# Purchasing
+See [[Egghead React on Rails Pro Deployment Highlights]] for a case study of React on Rails Pro usage at [egghead.io](https://egghead.io).
+
+### Purchasing
 You have 2 options:
 
 1. React on Rails Pro comes with a [ShakaCode Pro Support Plan](https://www.shakacode.com/work/shakacode-pro-support.pdf).
@@ -17,7 +19,7 @@ For more info, email [justin@shakacode.com](mailto:justin@shakacode.com).
 See [[Caching]] for details.
 
 ### Server Rendering
-Server rendering JavaScript evaluation is cached if `prerender_caching` is turned on in your Rails config. This applies to all JavaScript evaluation methods.
+Server rendering of JavaScript evaluation is cached if `prerender_caching` is turned on in your Rails config. This applies to all JavaScript evaluation methods, including ExecJS and the Node VM Renderer.
 
 ### Fragment Caching View Helpers
 * Fragment caching for `react_component` and `react_component_hash`, including lazy evaluation of props. 
