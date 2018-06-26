@@ -1,6 +1,6 @@
 *This wiki is used ONLY for React on Rails Pro, the paid, enhanced version or React on Rails.*
 
-2018-06-26: I'm looking for pilot customers of React on Rails Pro. Interested? Please email me at [justin@shakacode.com](mailto:justin@shakacode.com).
+2018-06-26: I'm looking for pilot customers of **React on Rails Pro**. Interested? Please email me at [justin@shakacode.com](mailto:justin@shakacode.com).
 
 # React on Rails Pro
 Node rendering and caching performance enhancements for React on Rails. 
