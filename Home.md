@@ -14,7 +14,16 @@ See [[Egghead React on Rails Pro Deployment Highlights]] for a case study of Rea
 Server rendering of JavaScript evaluation is cached if `prerender_caching` is turned on in your Rails config. This applies to all JavaScript evaluation methods, including ExecJS and the Node VM Renderer.
 
 ### Fragment Caching View Helpers
-Fragment caching for `react_component` and `react_component_hash`, including lazy evaluation of props. This saves a ton of CPU work for your web server.
+Fragment caching is available via the `cached_react_component` and `cached_react_component_hash` view helpers. This includes lazy evaluation of props. Such fragment caching saves a ton of CPU work for your web server and greatly reduces the request time.
+
+Fragment caching is a **HUGE** win, as it completely skips the evaluation costs of:
+
+1. Database calls to compute the props.
+2. Serialization the props values hash into a JSON string for evaluating JavaScript to server render.
+3. Costs associated with evaluating JavaScript from your Ruby code.
+4. Creating the HTML string containing the props and the server-rendered JavaScript code.
+
+Note, even without server rendering (without step 3 above), fragment caching is still effective.
 
 See [[Caching]] for more additional details.
 
