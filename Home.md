@@ -39,16 +39,16 @@ See the [[VM Renderer Docs]].
 ## Other Utility Methods
 See the [[Ruby API]].
 
-## Testimonials
+# Testimonials
 
 "Do you want your app to randomly crash sometimes in hard to predict ways? Then ExecJS is perfect for you"
 Anybody who regularly hits six digit request numbers a day is going to be in for a bad time." Pete Keen, https://egghead.io
 
 For details, see [[Egghead React on Rails Pro Deployment Highlights]].
 
-## FAQ
+# FAQ
 
-### Why should I use React on Rails Pro if ExecJS seems to work?
+## Why should I use React on Rails Pro if ExecJS seems to work?
 
 Caching is extremely useful to any server rendering you're doing, with or without ExecJS. 
 
@@ -58,7 +58,7 @@ React on Rails pro support caching at 2 levels:
 
 By doing such caching, you will take a CPU load off your Ruby server as well as improving response time. And this is with virtually no code changes on your part.
 
-## Purchasing
+# Purchasing
 You have 2 options:
 
 1. React on Rails Pro comes with a [ShakaCode Pro Support Plan](https://www.shakacode.com/work/shakacode-pro-support.pdf).
