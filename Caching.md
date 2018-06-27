@@ -49,7 +49,7 @@ Server rendering JavaScript evaluation requests are cached by a cache key that c
 1. Hash of the server bundle.
 2. The JavaScript code to evaluate.
 
-Note, if your server side JavaScript will be ever depend on externalities, such as AJAX calls for
+Note, if your server-side JavaScript will ever depend on externalities, such as AJAX calls for
 GraphQL, then you should set this caching to false.
 
 ## Fragment Caching
