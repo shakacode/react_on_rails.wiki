@@ -3,28 +3,20 @@
 2018-06-26: I'm looking for pilot customers of **React on Rails Pro**. Interested? Please [email me](mailto:justin@shakacode.com).
 
 # React on Rails Pro
-Node rendering and caching performance enhancements for React on Rails. 
+Performance enhancements and priority support for React on Rails.
 
 See [[Egghead React on Rails Pro Deployment Highlights]] for a case study of React on Rails Pro usage at [egghead.io](https://egghead.io).
-
-### Purchasing
-You have 2 options:
-
-1. React on Rails Pro comes with a [ShakaCode Pro Support Plan](https://www.shakacode.com/work/shakacode-pro-support.pdf).
-2. You can buy a license for $950/year. I can do a free trial for select companies.
-
-For more info, email [justin@shakacode.com](mailto:justin@shakacode.com).
 
 # Features
 
 ## Caching
-See [[Caching]] for details.
-
 ### Server Rendering
 Server rendering of JavaScript evaluation is cached if `prerender_caching` is turned on in your Rails config. This applies to all JavaScript evaluation methods, including ExecJS and the Node VM Renderer.
 
 ### Fragment Caching View Helpers
-* Fragment caching for `react_component` and `react_component_hash`, including lazy evaluation of props. 
+Fragment caching for `react_component` and `react_component_hash`, including lazy evaluation of props. This saves a ton of CPU work for your web server.
+
+See [[Caching]] for more additional details.
 
 ## React On Rails Pro VM Render
 The "React on Rails Pro VM Renderer" provides more efficient server rendering on a standalone Node JS server.
@@ -53,6 +45,26 @@ See the [[Ruby API]].
 Anybody who regularly hits six digit request numbers a day is going to be in for a bad time." Pete Keen, https://egghead.io
 
 For details, see [[Egghead React on Rails Pro Deployment Highlights]].
+
+## FAQ
+
+### Why should I use React on Rails Pro if ExecJS seems to work?
+
+Caching is extremely useful to any server rendering you're doing, with or without ExecJS. 
+
+React on Rails pro support caching at 2 levels:
+1. Caching of rendering request to ExecJS (or the Node renderer). This avoids extra calls to ExecJS.
+2. Fragment caching of server rendering. This avoids even the calculations of prop values from the database and the cost of converting the props to a string (lots of CPU there)
+
+By doing such caching, you will take a CPU load off your Ruby server as well as improving response time. And this is with virtually no code changes on your part.
+
+## Purchasing
+You have 2 options:
+
+1. React on Rails Pro comes with a [ShakaCode Pro Support Plan](https://www.shakacode.com/work/shakacode-pro-support.pdf).
+2. You can buy a license for $950/year. I can do a free trial for select companies.
+
+For more info, email [justin@shakacode.com](mailto:justin@shakacode.com).
 
 # References
 
