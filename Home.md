@@ -8,6 +8,13 @@ Performance enhancements and priority support for React on Rails.
 See [[Egghead React on Rails Pro Deployment Highlights]] for a case study of React on Rails Pro usage at [egghead.io](https://egghead.io).
 
 # Features
+## Code Splitting
+
+From [The Cost of JavaScript in 2018](https://medium.com/@addyosmani/the-cost-of-javascript-in-2018-7d8950fbb5d4):
+
+> To stay fast, only load JavaScript needed for the current page. Prioritize what a user will need and lazy-load the rest with code-splitting. This gives you the best chance at loading and getting interactive fast. Stacks with route-based code-splitting by default are game-changers.
+
+We've got this already in production at https://egghead.io.
 
 ## Caching
 ### Server Rendering
