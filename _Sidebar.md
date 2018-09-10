@@ -13,5 +13,5 @@
 * [[Ruby API]]
 
 ### Node VM Renderer Docs
-* [[VM Renderer Docs]]
-* [[VM Renderer JavaScript Configuration]]
+* [[Node React Render Docs]]
+* [[Node React Render JavaScript Configuration]]
