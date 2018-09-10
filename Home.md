@@ -34,8 +34,8 @@ Note, even without server rendering (without step 3 above), fragment caching is 
 
 See [[Caching]] for more additional details.
 
-## React On Rails Pro VM Render
-The "React on Rails Pro VM Renderer" provides more efficient server rendering on a standalone Node JS server.
+## React On Rails Pro Node React Render
+The "React on Rails Pro Node React Renderer" provides more efficient React Server Side Rendering on a standalone Node JS server.
 
 ### Overall Management Memory and CPU on both the Rendering and Ruby Servers
 A separate Node rendering server is easier to manage in terms of monitoring memory and CPU performance, allocating dynos, etc. This also makes it easier to manager the ruby servers, as you no longer have to consider the impact of starting an embedded V8. Thus, you can never hang your Ruby servers due to JavaScript memory leaks.
@@ -50,7 +50,7 @@ To limit the load on the renderer server or embedded ExecJS, caching of React re
 Due to poor performance and crashes due to memory leaks, the rolling restart of node workers was thus added as an option to the core rendering product. This option is cheap insurance against the renderer getting too slow from a memory leak due to a bug in some newly deployed JavaScript code.
 
 ### Docs
-See the [[VM Renderer Docs]].
+See the [[Node React Render Docs]].
 
 ## Other Utility Methods
 See the [[Ruby API]].
