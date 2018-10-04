@@ -3,6 +3,7 @@
 2018-06-26: I'm looking for pilot customers of **React on Rails Pro**. Interested? Please [email me](mailto:justin@shakacode.com).
 
 # React on Rails Pro
+## [Improve your server-response times up to 90% !](https://www.shakacode.com/services/react-on-rails-pro/)
 Performance enhancements and priority support for React on Rails.
 
 See [[Egghead React on Rails Pro Deployment Highlights]] for a case study of React on Rails Pro usage at [egghead.io](https://egghead.io).
