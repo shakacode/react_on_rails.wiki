@@ -6,6 +6,11 @@
 ## [Improve your server-response times up to 90% !](https://www.shakacode.com/services/react-on-rails-pro/)
 Performance enhancements and priority support for React on Rails.
 
+[HVMN Testimonial, Written by Paul Benigeri, October 12, 2018](https://github.com/shakacode/react_on_rails/blob/master/docs/testimonials/hvmn.md)
+
+> The price we paid for the consultation + the React on Rails pro license has already been made back a couple of times from hosting fees alone. The entire process was super hands off, and our core team was able to focus on shipping new feature during that sprint.
+
+
 See [[Egghead React on Rails Pro Deployment Highlights]] for a case study of React on Rails Pro usage at [egghead.io](https://egghead.io).
 
 # Features
