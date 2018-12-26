@@ -1,4 +1,4 @@
-*This wiki is used ONLY for React on Rails Pro, the paid, enhanced version or React on Rails.*
+*This wiki is used ONLY for React on Rails Pro, the paid, enhanced version of React on Rails.*
 
 2018-06-26: I'm looking for pilot customers of **React on Rails Pro**. Interested? Please [email me](mailto:justin@shakacode.com).
 
