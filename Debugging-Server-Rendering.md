@@ -1,6 +1,6 @@
 # Motivation
 
-Because server rendering uses react_component_hash, we can't just flip a switch and turn off server rendering to debug the code in the browser. Here are the steps to debug the rendering code if using the React on Rails Pro Node VM Renderer
+Because server rendering often uses `react_component_hash` to get the meta tags for SEO, we can't just flip a switch and turn off server rendering to debug the code in the browser. Here are the steps to debug the rendering code if using the React on Rails Pro Node VM Renderer.
 
 1. Start the compilation of the webpack files and in a separate process.
 2. Start Node process in its own shell with this command, like this:
