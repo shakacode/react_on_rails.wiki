@@ -81,7 +81,11 @@ By doing such caching, you will take a CPU load off your Ruby server as well as 
 # Purchasing
 React on Rails Pro comes with a ShakaCode Pro Support Plan.
 
-$150 billed monthly (or $125/month billed annually, $1,500) includes: 
+## Price
+* Quarterly, $150/month ($450)
+* Annual, $125/month ($1500)
+
+## Includes:
 
 1. A license for React on Rails Pro and any other packages that are not open source. Previously, I charged $950 a year if somebody didn't sign up for "Pro Support." 
 2. For each calendar month, up to one hour of support, via Slack, zoom, Github reviews, etc. or one hour removed from the invoice for additional consulting for the month at $125/hour.
