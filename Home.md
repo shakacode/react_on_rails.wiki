@@ -87,7 +87,7 @@ React on Rails Pro comes with a ShakaCode Pro Support Plan.
 
 ## Includes:
 
-1. A license for React on Rails Pro and any other packages that are not open source. Previously, I charged $950 a year if somebody didn't sign up for "Pro Support." 
+1. A license for React on Rails Pro.
 2. For each calendar month, up to one hour of support, via Slack, zoom, Github reviews, etc. or one hour removed from the invoice for additional consulting for the month at $125/hour.
 
 For more info, email [justin@shakacode.com](mailto:justin@shakacode.com).
