@@ -79,7 +79,7 @@ React on Rails pro support caching at 2 levels:
 By doing such caching, you will take a CPU load off your Ruby server as well as improving response time. And this is with virtually no code changes on your part.
 
 # Purchasing
-React on Rails Pro comes with a ShakaCode Pro Support Plan.
+See [React on Rails Pro](https://docs.google.com/document/d/1vwooIc6jKkuBOzllQ7rbVKMR2xOmeX0TpjHKxHcFyYo/edit#)
 
 ## Price
 * Quarterly, $150/month ($450)
