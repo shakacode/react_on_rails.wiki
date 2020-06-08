@@ -1,12 +1,15 @@
 *This wiki is used ONLY for React on Rails Pro, the paid, enhanced version of React on Rails.*
 
+See [React on Rails Pro](https://www.shakacode.com/react-on-rails-pro) for the most recent updates.
+
+
 # React on Rails Pro
-## [Improve your server-response times up to 90% !](https://www.shakacode.com/services/react-on-rails-pro/)
+## [Improve your server-response times up to 90% !](https://www.shakacode.com/react-on-rails-pro)
 Performance enhancements and priority support for React on Rails.
 
 [HVMN Testimonial, Written by Paul Benigeri, October 12, 2018](https://github.com/shakacode/react_on_rails/blob/master/docs/testimonials/hvmn.md)
 
-> The price we paid for the consultation + the React on Rails pro license has already been made back a couple of times from hosting fees alone. The entire process was super hands off, and our core team was able to focus on shipping new feature during that sprint.
+> The price we paid for the consultation + the React on Rails pro license has already been made back a couple of times from hosting fees alone. The entire process was super hands-off, and our core team was able to focus on shipping new features during that sprint.
 
 
 See [[Egghead React on Rails Pro Deployment Highlights]] for a case study of React on Rails Pro usage at [egghead.io](https://egghead.io).
@@ -30,7 +33,7 @@ Fragment caching is available via the `cached_react_component` and `cached_react
 Fragment caching is a **HUGE** win, as it completely skips the evaluation costs of:
 
 1. Database calls to compute the props.
-2. Serialization the props values hash into a JSON string for evaluating JavaScript to server render.
+2. Serialization of the props values hash into a JSON string for evaluating JavaScript to server render.
 3. Costs associated with evaluating JavaScript from your Ruby code.
 4. Creating the HTML string containing the props and the server-rendered JavaScript code.
 
@@ -42,7 +45,7 @@ See [[Caching]] for more additional details.
 The "React on Rails Pro Node React Renderer" provides more efficient React Server Side Rendering on a standalone Node JS server.
 
 ### Overall Management Memory and CPU on both the Rendering and Ruby Servers
-A separate Node rendering server is easier to manage in terms of monitoring memory and CPU performance, allocating dynos, etc. This also makes it easier to manager the ruby servers, as you no longer have to consider the impact of starting an embedded V8. Thus, you can never hang your Ruby servers due to JavaScript memory leaks.
+A separate Node rendering server is easier to manage in terms of monitoring memory and CPU performance, allocating dynos, etc. This also makes it easier to manage the ruby servers, as you no longer have to consider the impact of starting an embedded V8. Thus, you can never hang your Ruby servers due to JavaScript memory leaks.
 
 ### Proper Node Tooling
 A disadvantage of Ruby embedded JavaScript (ExecJS) is that it precludes the use of standard Node tooling for doing things like profiling and tracking down memory leaks. With the renderer on a separate Node.js server, we were able to use node-memwatch (https://github.com/marcominetti/node-memwatch) to find few memory leaks in the Egghead React code.
@@ -62,7 +65,7 @@ See the [[Ruby API]].
 # Testimonials
 
 "Do you want your app to randomly crash sometimes in hard to predict ways? Then ExecJS is perfect for you"
-Anybody who regularly hits six digit request numbers a day is going to be in for a bad time." Pete Keen, https://egghead.io
+Anybody who regularly hits six-digit request numbers a day is going to be in for a bad time." Pete Keen, https://egghead.io
 
 For details, see [[Egghead React on Rails Pro Deployment Highlights]].
 
