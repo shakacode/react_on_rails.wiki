@@ -85,13 +85,12 @@ By doing such caching, you will take a CPU load off your Ruby server as well as 
 See [React on Rails Pro](https://docs.google.com/document/d/1vwooIc6jKkuBOzllQ7rbVKMR2xOmeX0TpjHKxHcFyYo/edit#)
 
 ## Price
-* Quarterly, $150/month ($450)
-* Annual, $125/month ($1500)
+* Monthly, $135/month, via Github Sponsors
 
 ## Includes:
 
 1. A license for React on Rails Pro.
-2. For each calendar month, up to one hour of support, via Slack, zoom, Github reviews, etc. or one hour removed from the invoice for additional consulting for the month at $125/hour.
+2. For each calendar month, up to one hour of support, via Slack, zoom, Github reviews, etc. or one hour removed from the invoice for additional consulting for the month at $135/hour.
 
 For more info, email [justin@shakacode.com](mailto:justin@shakacode.com).
 
